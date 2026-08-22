@@ -1,11 +1,13 @@
 # ClipSky2
 
-Windows 用のシステムトレイ常駐型クリップボード履歴拡張アプリ「ClipSky2」の公開用リポジトリです。
+[日本語](#日本語) | [English](#english)
 
-> **このリポジトリについて**
-> このリポジトリには ClipSky2 の**ソースコードは含まれていません**。プライバシーポリシーなどの公開ドキュメント、および（将来的に）配布用インストーラーを置くためのリポジトリです。
+> This repository hosts distribution files and public documentation for ClipSky2. **The source code is not included here.**
+> このリポジトリはClipSky2の配布物と公開ドキュメント用です。**ソースコードは含まれていません。**
 
-## ClipSky2 とは
+---
+
+## 日本語
 
 Windows のシステムトレイに常駐して動作するクリップボード履歴アプリです。コピーしたテキストを自動的に記録し、Alt キーを2回連続で押すだけでいつでも履歴を呼び出せます。
 
@@ -26,19 +28,56 @@ Windows のシステムトレイに常駐して動作するクリップボード
 - 履歴ファイルは Windows DPAPI により暗号化され、同じ Windows ユーザーアカウントでのみ復号可能です
 - 本アプリはインターネット通信を行いません
 
-詳細は [プライバシーポリシー（日本語）](docs/privacy-policy.md) / [Privacy Policy (English)](docs/privacy-policy-en.md) をご覧ください。
+詳細は [プライバシーポリシー（日本語）](docs/privacy-policy.md) をご覧ください。
 
-## 入手方法
+### 入手方法
 
 - Microsoft Store（審査・公開準備中）
 - ダウンロード版インストーラー：このリポジトリの [Releases](../../releases) に公開され次第、掲載します
 
-## サポート・お問い合わせ
+### サポート・お問い合わせ
 
 - メールアドレス: cool.sky.ys@gmail.com
 
-## ライセンス
+---
 
+## English
+
+ClipSky2 is a clipboard history manager for Windows that lives in your system tray. It automatically records every piece of text you copy, and you can bring up the history at any time with a double-tap of the Alt key.
+
+### Key features
+
+- Automatically detects text copied to the clipboard and adds it to the history
+- Select an entry (or press Enter) to paste it directly into the window you were last using
+- Incremental search to instantly find the entry you need
+- Global hotkey (double-tap Alt) to show/hide the window
+- Save and reuse frequently-used text snippets
+- Launches automatically at Windows sign-in
+- Stays resident in the system tray — right-click for Open / Settings / Exit
+- Multilingual UI (Japanese / English)
+
+### Privacy & security
+
+- History is stored only on your own PC (`%LOCALAPPDATA%\ClipSky2\`) and is never sent to any external server
+- The history file is encrypted with the Windows Data Protection API (DPAPI) and can only be decrypted under the same Windows user account
+- The app performs no internet communication
+
+See the [Privacy Policy (English)](docs/privacy-policy-en.md) for details.
+
+### Getting the app
+
+- Microsoft Store (submission in progress)
+- Standalone installer: will be published to this repository's [Releases](../../releases) once available
+
+### Support
+
+- Email: cool.sky.ys@gmail.com
+
+---
+
+## License / ライセンス
+
+Copyright of the distributed packages and the contents of this repository belongs to the developer (Cool Sky). The source code is not public.
 配布パッケージおよび本リポジトリの内容の著作権は開発者（Cool Sky）に帰属します。ソースコードは非公開です。
 
 © 2026 Cool Sky. All rights reserved.
