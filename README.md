@@ -2,8 +2,8 @@
 
 [日本語](#日本語) | [English](#english)
 
-> This repository hosts distribution files and public documentation for ClipSky2. **The source code is not included here.**
-> このリポジトリはClipSky2の配布物と公開ドキュメント用です。**ソースコードは含まれていません。**
+> This repository hosts public documentation for ClipSky2. **The source code is not included here.**
+> このリポジトリはClipSky2の公開ドキュメント用です。**ソースコードは含まれていません。**
 
 ---
 
@@ -32,8 +32,7 @@ Windows のシステムトレイに常駐して動作するクリップボード
 
 ### 入手方法
 
-- Microsoft Store（審査・公開準備中）
-- ダウンロード版インストーラー：このリポジトリの [Releases](../../releases) に公開され次第、掲載します
+- [Microsoft Store から入手](https://apps.microsoft.com/detail/9p246fpgvnmh)
 
 ### サポート・お問い合わせ
 
@@ -66,8 +65,7 @@ See the [Privacy Policy (English)](docs/privacy-policy-en.md) for details.
 
 ### Getting the app
 
-- Microsoft Store (submission in progress)
-- Standalone installer: will be published to this repository's [Releases](../../releases) once available
+- [Get it from the Microsoft Store](https://apps.microsoft.com/detail/9p246fpgvnmh)
 
 ### Support
 
